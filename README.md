@@ -2,7 +2,7 @@
 
 > 依据 [Hello-Agents 第十四章《自动化深度研究智能体》](https://datawhalechina.github.io/hello-agents/#/./chapter14/%E7%AC%AC%E5%8D%81%E5%9B%9B%E7%AB%A0%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6%E6%99%BA%E8%83%BD%E4%BD%93) 的架构与配套代码复现，并做成可直接使用的中文研究应用。
 
-输入一个开放问题，研究智能体会把它拆成 3–5 个互补 TODOs，逐项检索、总结并写入笔记，最后整合为带引用编号、可点击回溯来源的 Markdown 报告。本项目位于 `D:\电商助理\deep-research-agent`，与原有「电商助理」项目完全隔离，没有修改原有业务文件。
+输入一个开放问题，研究智能体会把它拆成 3–5 个互补 TODOs，逐项检索、总结并写入笔记，最后整合为带引用编号、可点击回溯来源的 Markdown 报告。本项目位于独立的 `D:\deep-research-agent` 目录，不再放在其他工作区中；原有「电商助理」项目的业务文件没有被修改。
 
 ![DeepScope 最终报告与证据夹](docs/screenshots/04-citation-evidence.png)
 
@@ -15,7 +15,7 @@
 以后重新启动只需在 PowerShell 运行：
 
 ```powershell
-cd D:\电商助理\deep-research-agent
+cd D:\deep-research-agent
 powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
 ```
 
@@ -97,7 +97,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
 没有随项目提供任何真实 API 密钥。请自行准备一个 OpenAI 兼容模型服务，然后：
 
 ```powershell
-cd D:\电商助理\deep-research-agent\backend
+cd D:\deep-research-agent\backend
 Copy-Item .env.example .env
 notepad .env
 ```
@@ -136,7 +136,7 @@ TAVILY_API_KEY=你的Tavily密钥
 后端运行后，另开终端：
 
 ```powershell
-cd D:\电商助理\deep-research-agent\frontend
+cd D:\deep-research-agent\frontend
 npm run dev
 ```
 
@@ -234,7 +234,7 @@ deep-research-agent/
 ### 自动化测试：17 passed
 
 ```powershell
-cd D:\电商助理\deep-research-agent
+cd D:\deep-research-agent
 powershell -ExecutionPolicy Bypass -File .\scripts\test.ps1
 ```
 
@@ -280,7 +280,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\test.ps1
 - 新环境从零安装：
 
 ```powershell
-cd D:\电商助理\deep-research-agent
+cd D:\deep-research-agent
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r backend\requirements.txt
 cd frontend
