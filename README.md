@@ -1,6 +1,6 @@
 # DeepScope · 深度研究台
 
-> 依据 [Hello-Agents 第十四章《自动化深度研究智能体》](https://datawhalechina.github.io/hello-agents/#/./chapter14/%E7%AC%AC%E5%8D%81%E5%9B%9B%E7%AB%A0%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6%E6%99%BA%E8%83%BD%E4%BD%93) 的架构与配套代码复现，并做成可直接使用的中文研究应用。
+> 借鉴 [Hello-Agents 第十四章《自动化深度研究智能体》](https://datawhalechina.github.io/hello-agents/#/./chapter14/%E7%AC%AC%E5%8D%81%E5%9B%9B%E7%AB%A0%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B7%B1%E5%BA%A6%E7%A0%94%E7%A9%B6%E6%99%BA%E8%83%BD%E4%BD%93) 与配套示例的架构、模块划分和工具接入思路，独立实现核心流程并增强为可直接使用的中文研究应用。
 
 输入一个开放问题，研究智能体会把它拆成 3–5 个互补 TODOs，逐项检索、总结并写入笔记，最后整合为带引用编号、可点击回溯来源的 Markdown 报告。本项目位于独立的 `D:\deep-research-agent` 目录，不再放在其他工作区中；原有「电商助理」项目的业务文件没有被修改。
 
@@ -310,4 +310,4 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start.ps1
 - [英文版 Chapter 14](https://github.com/datawhalechina/hello-agents/blob/main/docs/chapter14/Chapter14-Automated-Deep-Research-Agent.md) 与 [Hello-Agents README](https://github.com/datawhalechina/hello-agents/blob/main/README.md)（内置演示资料）
 - 框架：HelloAgents 0.2.9、FastAPI、Vue 3、Vite、marked、DOMPurify
 
-本项目的实现代码为按章节架构重新组织并增强，参考了官方示例的模块划分、提示词思想与工具接入方式；证据账本、离线演示引擎、界面、错误处理与测试为本项目新增实现。
+本项目借鉴了 Hello-Agents 第十四章的架构、模块划分、提示词思想与工具接入方式，并参考官方示例进行独立实现与重构；证据账本、离线演示引擎、Tavily/Bing 搜索适配、中文研究界面、错误处理与测试为本项目新增实现。我们感谢原章节与官方示例提供的学习基础。
