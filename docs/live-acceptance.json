@@ -1,0 +1,57 @@
+{
+  "verified_at": "2026-12-27T17:02:36+08:00",
+  "verification": "real external DeepSeek API + live Bing RSS search through running FastAPI SSE endpoint",
+  "secrets_recorded": false,
+  "configuration": {
+    "mode": "live",
+    "llm_provider": "deepseek",
+    "llm_model": "deepseek-chat",
+    "base_url": "https://api.deepseek.com",
+    "search_backend": "bing-rss",
+    "search_api_setting": "bing"
+  },
+  "topic": "Datawhale 是一个什么样的组织？",
+  "http_status": 200,
+  "stats": {
+    "mode": "live",
+    "tasks_total": 5,
+    "tasks_completed": 5,
+    "tasks_skipped": 0,
+    "sources_total": 25,
+    "cited_sources": 25,
+    "elapsed_ms": 45344
+  },
+  "observed_events": {
+    "phase": 3,
+    "status": 12,
+    "tool_call": 11,
+    "todo_list": 1,
+    "task_status": 10,
+    "sources": 5,
+    "task_summary_chunk": 3446,
+    "report_note": 1,
+    "final_report": 1,
+    "done": 1
+  },
+  "report_checks": {
+    "characters": 6830,
+    "unique_citation_ids": 25,
+    "distinct_source_urls": 5,
+    "note_tool_task_notes": 5,
+    "note_tool_conclusion_notes": 1,
+    "report_file": "docs/live-research-report.md"
+  },
+  "degraded_probe_before_search_fallback": {
+    "search_backend": "duckduckgo",
+    "result": "ConnectTimeout after about 10 seconds per sub-task",
+    "tasks_completed": 0,
+    "tasks_skipped": 5,
+    "sources_total": 0,
+    "report_behaviour": "Explicitly stated no evidence-backed conclusions; no fabricated citations or facts."
+  },
+  "limitations": [
+    "The keyless Bing RSS backend returns titles, links and summaries but does not fetch full pages.",
+    "In this run each of the five different sub-queries returned the same top five Bing results, so breadth is limited despite 25 valid task-scoped citations.",
+    "Other external providers were not called."
+  ]
+}

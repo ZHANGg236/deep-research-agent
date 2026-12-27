@@ -1,0 +1,69 @@
+{
+  "verified_at": "2026-12-27T17:47:19+08:00",
+  "verification": "real external DeepSeek API + live Tavily Search API through running FastAPI SSE endpoint",
+  "secrets_recorded": false,
+  "configuration": {
+    "mode": "live",
+    "llm_provider": "deepseek",
+    "llm_model": "deepseek-chat",
+    "search_backend": "tavily",
+    "fetch_full_page": true,
+    "max_results_per_task": 5
+  },
+  "topic": "Datawhale 是一个什么样的组织？",
+  "http_status": 200,
+  "stats": {
+    "mode": "live",
+    "tasks_total": 5,
+    "tasks_completed": 5,
+    "tasks_skipped": 0,
+    "sources_total": 25,
+    "cited_sources": 25,
+    "elapsed_ms": 87891
+  },
+  "observed_events": {
+    "phase": 3,
+    "status": 12,
+    "tool_call": 11,
+    "todo_list": 1,
+    "task_status": 10,
+    "sources": 5,
+    "task_summary_chunk": 5653,
+    "report_note": 1,
+    "final_report": 1,
+    "done": 1
+  },
+  "report_checks": {
+    "characters": 11552,
+    "unique_citation_ids": 25,
+    "evidence_entries": 25,
+    "fetched_full_text_entries": 25,
+    "distinct_source_urls": 24,
+    "distinct_domains": [
+      "ai.opc.tools",
+      "aigc.izzi.cn",
+      "apibit.com",
+      "baike.baidu.com",
+      "blog.csdn.net",
+      "cloud.baidu.com",
+      "cloud.tencent.cn",
+      "cloud.tencent.com",
+      "datawhaler.feishu.cn",
+      "developer.cloud.tencent.com",
+      "elsewhere.news",
+      "mp.weixin.qq.com",
+      "news.qq.com",
+      "osp.io",
+      "podcasts.apple.com",
+      "segmentfault.com",
+      "www.dadatok.com",
+      "www.datawhale.cn",
+      "www.maomu.com",
+      "zhuanlan.zhihu.com"
+    ],
+    "backend_labels": [
+      "tavily"
+    ],
+    "report_file": "docs/tavily-live-research-report.md"
+  }
+}
