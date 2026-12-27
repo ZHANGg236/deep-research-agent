@@ -1,0 +1,13 @@
+.venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+backend/notes/*
+!backend/notes/.gitkeep
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+
